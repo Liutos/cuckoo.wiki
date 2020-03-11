@@ -1,4 +1,4 @@
-# 要求
+# 环境要求
 
 要使用下文提及的功能，你的系统必须要：
 
@@ -21,14 +21,14 @@ Workflow的劣势在于：
 1. 只针对特定的场景。例如，目前只支持用Workflow创建任务（含提醒），以及查看接下来的任务，暂时没有其它功能；
 2. Alfred的Workflow功能是一个需要额外付费的功能。
 
-# 创建Alfred Workflow
+# 安装Workflow
 
-目前要使用cuckoo提供的Alfred Workflow功能的话，需要先手动创建这一批Workflow。目前在我的系统中创建的Workflow如下图所示
+首先到cuckoo项目的[release页面](https://github.com/Liutos/cuckoo/releases)中点击*cuckoo-alfredworkflow-0.1.0.alfredworkflow*下载。
 
-<!-- 这里需要一张图片 -->
+下载完毕后，双击这个.alfredworkflow文件即可导入到Alfred中。只需要做必要的设置就可以使用了。
 
-下文讲解一下如何配置用于创建任务的Workflow。
+# 使用Workflow
 
-## 创建任务的Workflow
+## 创建任务和提醒
 
 to be continued
