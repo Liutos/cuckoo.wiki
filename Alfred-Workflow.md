@@ -31,4 +31,35 @@ Workflow的劣势在于：
 
 ## 创建任务和提醒
 
-to be continued
+调起Alfred的输入框后，通过`callback`关键字可以触发创建任务和提醒的工作流，如下列视频所演示的那样
+
+<video controls>
+  <source src="https://raw.githubusercontent.com/wiki/liutos/cuckoo/创建任务的Workflow演示.mp4" type="video/mp4">
+</video>
+
+`callback`能够接受如下几种格式的参数：
+
+- `+1d 12:00 test`，表示创建一个标题为`test`的、在1天后的12点0分弹出的提醒；
+- `2021-01-01 00:00 test`，表示创建一个标题为`test`的、在2021年的1月1日的0点0分弹出的提醒；
+- `01-01 00:00 test`，表示创建一个标题为`test`的、在今年的1月1日的0点0分弹出的提醒；
+- `01 00:00 test`，表示创建一个标题为`test`的、在本月1日的0点0分弹出的提醒；
+- `1 test`，表示创建一个标题为`test`的、1分钟后弹出的提醒；
+- `10:20 test`，表示创建一个标题为`test`的、在今天的10点20分弹出的提醒；
+
+此外，对于上述的任何一种格式的参数，都可以在标题之后，传入如下的额外参数控制任务和提醒的其它设置：
+
+- `*repeat_pattern`，可以指定这个提醒的重复模式。其中`repeat_pattern`支持以下的几种格式：
+  - `daily`，每隔24小时重复一次；
+  - `hourly`，每隔1小时重复一次；
+  - `minutely`，每隔1分钟重复一次；
+  - `monthly`，每隔“一个月”重复一次——具体的重复方式是由[date-arithmetic](https://www.npmjs.com/package/date-arithmetic)的`.add`方法及`month`时间单位决定；
+  - `weekly`，每隔7天重复一次；
+  - `yearly`，每隔“一年”重复一次，具体的时间间隔也是由`date-arithmetic`库决定的；
+  - `every_X_days`，其中`X`可以为任意数字，表示每隔`X`天重复一次；
+  - `every_X_hours`，表示每隔`X`个小时重复一次；
+  - `every_X_minutes`，表示每隔`X`分钟重复一次；
+- `\X`，可以指定这个任务的`device`属性。一般传入`\mobilePhone`，使得弹出提醒的同时可以向手机微信帐号发送通知。
+
+## 查看接下来的提醒
+
+调起Alfred的输入框后，输入关键字`following`可以查看接下来将会弹出的提醒。
