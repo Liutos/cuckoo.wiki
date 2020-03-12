@@ -33,9 +33,7 @@ Workflow的劣势在于：
 
 调起Alfred的输入框后，通过`callback`关键字可以触发创建任务和提醒的工作流，如下列视频所演示的那样
 
-<video controls>
-  <source src="https://raw.githubusercontent.com/wiki/liutos/cuckoo/创建任务的Workflow演示.mp4" type="video/mp4">
-</video>
+![创建任务的Workflow演示](https://raw.githubusercontent.com/wiki/liutos/cuckoo/创建任务的Workflow演示.gif)
 
 `callback`能够接受如下几种格式的参数：
 
