@@ -63,4 +63,4 @@ NODE_ENV=local npm run dev
 
 # 创建定时提醒
 
-推荐使用[Alfred Workflow](https://github.com/Liutos/cuckoo/wiki/Alfred-Workflow)和[Emacs插件](https://github.com/Liutos/cuckoo/wiki/Emacs%E6%8F%92%E4%BB%B6)来与cuckoo交互。
+推荐使用[Alfred Workflow](https://github.com/Liutos/cuckoo/wiki/Alfred-Workflow)和[Emacs插件](https://github.com/Liutos/cuckoo/wiki/Emacs%E6%AC%A1%E6%A8%A1%E5%BC%8Forg-cuckoo)来与cuckoo交互。
